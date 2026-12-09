@@ -1,6 +1,8 @@
 # Erdős Problem #1063 — Kernel-Verified $o(k \cdot \operatorname{lcm}(1, \dots, k-1))$ Upper Bound
 
-This repository contains a standalone, zero-dependency Lean 4.36.0 formalization of a sharp elementary upper bound resolving the open upper-bound question in **Erdős Problem #1063** (`FormalConjectures/ErdosProblems/1063.lean`, `erdos_1063.better_upper`).
+This repository contains a standalone, zero-dependency Lean 4.36.0 formalization of a sharp elementary upper bound improving Cambie's bound for **Erdős Problem #1063** (`FormalConjectures/ErdosProblems/1063.lean`, `erdos_1063.better_upper`).
+
+> **Scope & Prior Art Note:** Stronger *subexponential* bounds ($\exp\!\bigl(\tfrac{k}{\log k}(\log\log k + \log\log\log k + \log 2)\bigr)$ by LEAP `[Ku+26]`, merged as `erdos_1063.variants.subexponential_upper_bound`, and $\exp(12 k \log\log k / \log k)$ in open PR [`google-deepmind/formal-conjectures#9326`](https://github.com/google-deepmind/formal-conjectures/pull/9326)) already supersede this bound asymptotically. The value of this artifact is a completely self-contained, single-file, **zero-Mathlib** Lean 4.36.0 elementary proof showing $n_k < 2\operatorname{lcm}(1, \dots, k-1) + k = o(k \cdot \operatorname{lcm}(1, \dots, k-1))$ via a single prime in $(k/2, 2(k-1)/3]$.
 
 ## Problem Statement
 
