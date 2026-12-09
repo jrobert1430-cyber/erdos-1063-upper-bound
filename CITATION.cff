@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Erdos Problem #1063: Kernel-Verified Elementary o(k lcm(1, ..., k-1)) Upper Bound"
+message: "If you cite this Lean 4.36.0 formalization, please use the metadata below."
+type: software
+authors:
+  - family-names: Roberts
+    given-names: Josh
+    alias: jdrober5
+doi: 10.5281/zenodo.25026288
+url: "https://github.com/jrobert1430-cyber/erdos-1063-upper-bound"
+repository-code: "https://github.com/jrobert1430-cyber/erdos-1063-upper-bound"
+license: MIT
+date-released: "2026-12-09"
